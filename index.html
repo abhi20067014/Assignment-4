@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Registration Form</title>
+</head>
+<body>
+<h1><pre>             Registration Form</pre></h1>
+<form>
+    <table border="1" width="700" height="800" >
+        <th colspan="2" bgcolor="lavender">Personal Details</th>
+        <tr><td>First Name :* </td><td><input type="text" name="fn" id="required"></td></tr>
+        <tr><td>Last Name :*</td><td> <input type="text" name="ln" id="required"></td></tr>
+        <tr><td>Email :*</td><td> <input type="email" name="eid" id="required"></td></tr>
+        <tr><td>Phone Number :</td><td><input type="number" name="no." id="required"></td></tr>
+        <th colspan="2" bgcolor="lavender">Account Details</th>
+        <tr><td>Username :* </td><td><input type="text" name="un" id="required"></td></tr>
+        <tr><td>Password:*</td><td> <input type="password" name="ps" id="required"></td></tr>
+        <tr><td>Comfirm Password :* </td><td><input type="password" name="ps" id="required"></td></tr>
+        <th colspan="2" bgcolor="lavender">Address</th>
+        <tr><td>Address Line 1 :* </td><td><input type="text" name="ads" id="required"></td></tr>
+        <tr><td>Address Line 2 :* </td><td><input type="text" name="ads" id="required"></td></tr>
+        <tr><td>city:* </td><td><input type="text" name="city" id="required"></td></tr>
+        <tr><td>State:* </td><td><select name="state" id="">
+            <option value="--Select State--" >Select state</option>
+            <option value="--Select State--" >Rajasthan</option>
+            <option value="--Select State--" >Harayana</option>
+            <option value="--Select State--" >Raipur</option>
+            <option value="--Select State--" >Utterprdesh</option>
+        </select></td></tr>
+        <th colspan="2" bgcolor="lavender">Preference</th>
+        <tr><td>Gender :* <td><input type="checkbox" name="gn" id="required">Male
+            <input type="checkbox" name="gn" id="required">Female
+            <input type="checkbox" name="gn" id="required">other</td></td></tr>
+        <tr><td>subscribe Newsletter :</td><td><input type="checkbox" name="ads" id="required"></td></tr>
+        <tr><td>Short Bio :</td><td><textarea rows="3" cols="40" name="ak"></textarea></td></tr>
+        <tr><th colspan="2"><input type="checkbox" name="gn" id="required">I agree to Terms and conditions</th></tr>
+        <tr><th colspan="2"><input type="submit" name="submit" value="Submit" />
+        <input type="reset" name="reset" value="Reset" /></th></tr>
+    </table>
+    <hr>
+    <h2>Terms and Conditions</h2>
+    <div class="term" style="border: 2px solid black"; width="400px";>
+        <table>
+            <h3>Terms and Conditions</h3>
+            <p>Welcome to our registration poratl. By registring,you agree to the following terms and conditions:</p>
+            <ul>
+                <li>You must provide accurate and complete information</li>
+                <li>your password must be kept confidential</li>
+                <li>We reserve the right to cancel accounts that voilate our policies </li>
+                <li>All data is processed according to our privacy policiy</li>
+                <li>Use the form responsibility</li>
+            </ul>
+        </table>
+    </div>
+</form>
+</body>
+</html>
